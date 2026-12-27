@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pkl
+*.pickle
+*.lammpstrj
+*.restart
+.env*
+.venv/
+/data/
+/references/
+/models/
+/fingerprints/

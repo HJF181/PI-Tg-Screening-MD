@@ -1,0 +1,20 @@
+{
+  "candidate": "Novel_PI_1",
+  "short_name": "2,3,6,7-NTDA + 4,4'''-Diamino-p-quaterphenyl",
+  "ml_pred_tg_C": 463.29,
+  "ml_pred_sd_C": 6.49,
+  "md_tg_C": 438.75,
+  "md_tg_boot_sd_C": 13.58,
+  "md_tg_boot_ci68_C": [
+    425.75,
+    451.75
+  ],
+  "md_tg_block_se_sd_C": 15.49,
+  "uncertainty_method": "dof_corrected_residual_bootstrap_1000",
+  "diff_md_minus_ml_C": -24.54,
+  "rel_diff_pct": -5.59,
+  "density_300K_g_cm3": 1.2099,
+  "bilinear_fit_r2": 0.99371,
+  "alpha_glass_1e4_per_K": 1.5494,
+  "alpha_rubber_1e4_per_K": 4.6268
+}

@@ -1,0 +1,20 @@
+{
+  "candidate": "Novel_PI_3",
+  "short_name": "Fluorenone_DA + 4,4''-Diamino-p-terphenyl",
+  "ml_pred_tg_C": 453.42,
+  "ml_pred_sd_C": 8.98,
+  "md_tg_C": 484.25,
+  "md_tg_boot_sd_C": 10.18,
+  "md_tg_boot_ci68_C": [
+    473.25,
+    493.0
+  ],
+  "md_tg_block_se_sd_C": 7.93,
+  "uncertainty_method": "dof_corrected_residual_bootstrap_1000",
+  "diff_md_minus_ml_C": 30.83,
+  "rel_diff_pct": 6.37,
+  "density_300K_g_cm3": 1.2646,
+  "bilinear_fit_r2": 0.99634,
+  "alpha_glass_1e4_per_K": 1.4737,
+  "alpha_rubber_1e4_per_K": 4.1379
+}

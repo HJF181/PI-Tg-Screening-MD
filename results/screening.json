@@ -1,0 +1,38 @@
+{
+  "virtual_library": {
+    "clean_dianhydrides": 106,
+    "clean_diamines_total": 745,
+    "diamines_crossed": 600,
+    "raw_valid_polycondensations": 63600,
+    "excluded_known_in_datacsv_or_cej": 916,
+    "excluded_internal_cycle_duplicates": 202,
+    "unique_novel_hypothetical_pis": 62482,
+    "pred_tg_stats_C": {
+      "min": 127.93,
+      "p25": 240.33,
+      "median": 263.9,
+      "p75": 291.55,
+      "p95": 354.02,
+      "max": 476.02
+    },
+    "mean_ensemble_sd_C": 9.3
+  },
+  "screening_gates": {
+    "pred_tg_range_C": [
+      415.0,
+      490.0
+    ],
+    "max_ensemble_sd_C": 13.5,
+    "max_3arch_spread_C": 13.0,
+    "max_sa_dianhydride": 2.95,
+    "max_sa_diamine": 2.5,
+    "max_sa_polymer_hcap": 2.95,
+    "regioregular_symmetric_required": true,
+    "tanimoto_range_vs_datacsv": [
+      0.35,
+      0.88
+    ],
+    "pairwise_top3_tanimoto_max": 0.55,
+    "candidates_passing_all_gates": 135
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "candidate": "Novel_PI_2",
+  "short_name": "1,2,5,6-NTDA + 2,7-DAN",
+  "ml_pred_tg_C": 474.36,
+  "ml_pred_sd_C": 6.79,
+  "md_tg_C": 443.0,
+  "md_tg_boot_sd_C": 19.01,
+  "md_tg_boot_ci68_C": [
+    426.0,
+    461.25
+  ],
+  "md_tg_block_se_sd_C": 10.36,
+  "uncertainty_method": "dof_corrected_residual_bootstrap_1000",
+  "diff_md_minus_ml_C": -31.36,
+  "rel_diff_pct": -7.08,
+  "density_300K_g_cm3": 1.2726,
+  "bilinear_fit_r2": 0.99667,
+  "alpha_glass_1e4_per_K": 1.3098,
+  "alpha_rubber_1e4_per_K": 2.361
+}
